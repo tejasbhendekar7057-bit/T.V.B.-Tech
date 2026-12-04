@@ -1,0 +1,6 @@
+{
+  "name": "ClipCut",
+  "description": "Cut uploaded videos into 1 to 1.5 minute clips and download each clip directly to your device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

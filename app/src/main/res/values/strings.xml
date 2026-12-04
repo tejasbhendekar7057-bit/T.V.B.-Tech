@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">ClipCut</string>
+    <string name="studio_tagline">ExoPlayer Preview · 1–1.5m Highlight Clipper</string>
+    <string name="upload_video_cta">Upload Video</string>
+    <string name="browse_files_cta">Browse Files</string>
+    <string name="change_video_cta">Replace</string>
+    <string name="empty_title">Drop in a long video</string>
+    <string name="empty_subtitle">Preview your video with ExoPlayer before processing, pick the best moments and jokes in 1:00 to 1:30 clips, and download each clip.</string>
+    <string name="clip_duration_label">Target Clip Length</string>
+    <string name="mode_best_highlights">Best Moments &amp; Jokes</string>
+    <string name="mode_auto_split">Auto-Split</string>
+    <string name="mode_custom_range">Custom</string>
+    <string name="cut_clips_cta">Cut Clips</string>
+    <string name="cut_single_clip_cta">Cut Selected Clip</string>
+    <string name="cancel_cutting">Cancel</string>
+    <string name="download_clip">Download</string>
+    <string name="downloaded_clip">Saved</string>
+    <string name="download_all_clips">Download All</string>
+    <string name="preview_clip">Play clip</string>
+    <string name="share_clip">Share clip</string>
+    <string name="delete_clip">Delete clip</string>
+    <string name="clips_section_title">Ready Clips</string>
+    <string name="clips_empty_hint">Cut clips from your uploaded video will appear here with one-tap download.</string>
+</resources>
